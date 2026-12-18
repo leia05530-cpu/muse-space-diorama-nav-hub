@@ -1,0 +1,8 @@
+{
+  "description": "箱庭导航空间：点房间部件跳转各应用入口、常用链接中控。",
+  "entry": "client/dist/index.html",
+  "name": "箱庭导航中控",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "diorama-nav-hub"
+}

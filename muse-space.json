@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "箱庭导航中控",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "导航",
+    "箱庭",
+    "效率"
+  ],
+  "summary": "点房间部件打开入口，常用链接一处直达",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
